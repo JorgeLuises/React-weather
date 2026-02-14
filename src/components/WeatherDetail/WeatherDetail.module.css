@@ -1,0 +1,33 @@
+.container {
+    text-align: center;
+    color: blanchedalmond;
+}
+
+.mainTemp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.temps {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 2rem;
+}
+
+.currentTemp {
+    font-size: 5rem;
+    font-weight: 900;
+    margin: 0;
+}
+
+.temps p {
+    font-weight: 800;
+}
+
+.temps span {
+    font-weight: 400;
+}
+

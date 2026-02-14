@@ -1,0 +1,9 @@
+.alert {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 900;
+    background-color: red;
+    padding: 1rem;
+}
